@@ -51,7 +51,7 @@ import { Article } from '../../models';
                 <div class="article-preview">
                   <div class="article-meta">
                     <a [routerLink]="['/profile', article.author.username]">
-                      <img [src]="article.author.image || 'https://api.realworld.io/images/smiley-cyrus.jpeg'" />
+                      <img [src]="article.author.image || 'https://i.pravatar.cc/150?img=3'" />
                     </a>
                     <div class="info">
                       <a [routerLink]="['/profile', article.author.username]" class="author">{{ article.author.username }}</a>

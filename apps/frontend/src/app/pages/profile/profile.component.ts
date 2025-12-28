@@ -21,7 +21,7 @@ import { Profile, Article } from '../../models';
           <div class="container">
             <div class="row">
               <div class="col-xs-12 col-md-10 offset-md-1">
-                <img [src]="profile()!.image || 'https://api.realworld.io/images/smiley-cyrus.jpeg'" class="user-img" />
+                <img [src]="profile()!.image || 'https://i.pravatar.cc/150?img=3'" class="user-img" />
                 <h4>{{ profile()!.username }}</h4>
                 <p>{{ profile()!.bio }}</p>
                 @if (isOwnProfile()) {
@@ -62,7 +62,7 @@ import { Profile, Article } from '../../models';
                   <div class="article-preview">
                     <div class="article-meta">
                       <a [routerLink]="['/profile', article.author.username]">
-                        <img [src]="article.author.image || 'https://api.realworld.io/images/smiley-cyrus.jpeg'" />
+                        <img [src]="article.author.image || 'https://i.pravatar.cc/150?img=3'" />
                       </a>
                       <div class="info">
                         <a [routerLink]="['/profile', article.author.username]" class="author">{{ article.author.username }}</a>

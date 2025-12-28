@@ -27,9 +27,7 @@ import { AuthService } from '../../services/auth.service';
             </li>
             <li class="nav-item">
               <a class="nav-link" [routerLink]="['/profile', authService.currentUser()?.username]" routerLinkActive="active">
-                @if (authService.currentUser()?.image) {
-                  <img [src]="authService.currentUser()?.image" class="user-pic" />
-                }
+                <img [src]="authService.currentUser()?.image || 'https://i.pravatar.cc/150?img=3'" class="user-pic" />
                 {{ authService.currentUser()?.username }}
               </a>
             </li>
