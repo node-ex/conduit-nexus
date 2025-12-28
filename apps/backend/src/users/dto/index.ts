@@ -1,4 +1,4 @@
-import { IsEmail, IsNotEmpty, IsOptional, IsString, MinLength } from 'class-validator';
+import { IsEmail, IsNotEmpty, IsOptional, IsString, MinLength, ValidateNested } from 'class-validator';
 import { Type } from 'class-transformer';
 
 class CreateUserData {
@@ -15,6 +15,7 @@ class CreateUserData {
 }
 
 export class CreateUserDto {
+  @ValidateNested()
   @Type(() => CreateUserData)
   user: CreateUserData;
 }
@@ -29,6 +30,7 @@ class LoginUserData {
 }
 
 export class LoginUserDto {
+  @ValidateNested()
   @Type(() => LoginUserData)
   user: LoginUserData;
 }
@@ -57,6 +59,7 @@ class UpdateUserData {
 }
 
 export class UpdateUserDto {
+  @ValidateNested()
   @Type(() => UpdateUserData)
   user: UpdateUserData;
 }
