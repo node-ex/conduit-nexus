@@ -55,5 +55,5 @@ externalPort = 80
 
 [deployment]
 deploymentTarget = "autoscale"
-run = ["bash", "-c", "node dist/apps/backend/main.js & pnpm dlx serve --single dist/apps/frontend/browser -l 5000"]
-build = ["pnpm", "nx", "run-many", "--target=build", "--all=true"]
+run = ["node", "dist/apps/backend/main.js"]
+build = ["bash", "-c", "pnpm nx build frontend --configuration=production && pnpm nx build backend --configuration=production"]
