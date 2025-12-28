@@ -77,7 +77,7 @@ import { Article, Comment } from '../../models';
                     <textarea class="form-control" placeholder="Write a comment..." rows="3" [(ngModel)]="commentBody" name="commentBody"></textarea>
                   </div>
                   <div class="card-footer">
-                    <img [src]="authService.currentUser()?.image || 'https://api.realworld.io/images/smiley-cyrus.jpeg'" class="comment-author-img" />
+                    <img [src]="authService.currentUser()?.image || 'https://i.pravatar.cc/150?img=3'" class="comment-author-img" />
                     <button class="btn btn-sm btn-primary" type="submit">Post Comment</button>
                   </div>
                 </form>
@@ -94,7 +94,7 @@ import { Article, Comment } from '../../models';
                   </div>
                   <div class="card-footer">
                     <a [routerLink]="['/profile', comment.author.username]" class="comment-author">
-                      <img [src]="comment.author.image || 'https://api.realworld.io/images/smiley-cyrus.jpeg'" class="comment-author-img" />
+                      <img [src]="comment.author.image || 'https://i.pravatar.cc/150?img=3'" class="comment-author-img" />
                     </a>
                     &nbsp;
                     <a [routerLink]="['/profile', comment.author.username]" class="comment-author">{{ comment.author.username }}</a>
