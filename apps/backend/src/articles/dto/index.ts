@@ -1,4 +1,4 @@
-import { IsNotEmpty, IsOptional, IsString, IsArray } from 'class-validator';
+import { IsNotEmpty, IsOptional, IsString, IsArray, ValidateNested } from 'class-validator';
 import { Type } from 'class-transformer';
 
 class CreateArticleData {
@@ -21,6 +21,7 @@ class CreateArticleData {
 }
 
 export class CreateArticleDto {
+  @ValidateNested()
   @Type(() => CreateArticleData)
   article: CreateArticleData;
 }
@@ -40,6 +41,7 @@ class UpdateArticleData {
 }
 
 export class UpdateArticleDto {
+  @ValidateNested()
   @Type(() => UpdateArticleData)
   article: UpdateArticleData;
 }
@@ -51,6 +53,7 @@ class CreateCommentData {
 }
 
 export class CreateCommentDto {
+  @ValidateNested()
   @Type(() => CreateCommentData)
   comment: CreateCommentData;
 }
